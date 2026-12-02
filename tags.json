@@ -766,5 +766,11 @@
     "rev": "e67af4ba30f9b4058d56979bd913be4fea30525a",
     "version": "11.1.0",
     "hash": "sha256-NChIiwFnzBTq3UT22/vM9nQt3eTyQHP0ZagxmDLU5AY="
+  },
+  "11.1.1": {
+    "repo": "swipl-devel",
+    "rev": "7ba51f513cfc4a583b7463b27bb84e6dc70e5b29",
+    "version": "11.1.1",
+    "hash": "sha256-ssUmw/i7m47M6OZNFv2Sn7huMq/Rj1R4n9U5JF4F8RQ="
   }
 }
