@@ -55,9 +55,9 @@
   },
   "master": {
     "repo": "swipl-devel",
-    "rev": "f7bcefacf169966ab6b75101c3056e1daf60db44",
+    "rev": "2928806399f09da0408932d86cf3ca2aa12c7e87",
     "version": "11.1.1",
-    "hash": "sha256-PXtNkDG1LhrmW9EKa77vJsZrzygc4P08q/4zyLy6J2A="
+    "hash": "sha256-U2rVIzXHYuXDZyfqK0Wgtjg5bxt/ItmK8ps4YJlY4yU="
   },
   "quoted-char-escapes": {
     "repo": "swipl-devel",
