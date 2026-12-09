@@ -143,6 +143,12 @@
     "version": "11.0.1",
     "hash": "sha256-uFZReLO+OBHx2GRN0o626MtQDFYuTaOsRlADhLu24OI="
   },
+  "11.0.2": {
+    "repo": "swipl",
+    "rev": "5d2503f5bb2ed44f1fab16e453cdff21959abd75",
+    "version": "11.0.2",
+    "hash": "sha256-0ly4HSLk0CPJSmGSVg1jkezNbBPV5F9/2XX4jsQdkeI="
+  },
   "8.5.0": {
     "repo": "swipl-devel",
     "rev": "b1a7342b0d68911a1cbe5eb0523651570681127c",
