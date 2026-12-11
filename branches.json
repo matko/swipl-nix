@@ -89,6 +89,12 @@
     "version": "9.3.24",
     "hash": "sha256-F4juvTAmFZAKBa5ovsJQxRJWqCzXQRHwWyIZRTs+NL8="
   },
+  "signpath": {
+    "repo": "swipl-devel",
+    "rev": "6384249b2199b02d27638e94fced50c37b6a88df",
+    "version": "11.1.1",
+    "hash": "sha256-zzWgyFDL1IfvSMQmvZpxCFYwH5OCzc+5HKd/BmlRbW0="
+  },
   "signpath-test": {
     "repo": "swipl-devel",
     "rev": "4337fc12b12254754393cf844e2fe6823af4e246",
