@@ -109,9 +109,9 @@
   },
   "stable": {
     "repo": "swipl-devel",
-    "rev": "9645d1bb32daaaa0d553e71c28df5cdb23ff8150",
-    "version": "11.0.3",
-    "hash": "sha256-3+uqetV/5xb9W/LVIj0QBhUinjpTv6v1opPrCb964ZM="
+    "rev": "b610936f1d70b87876fb9ccb1e7ea7824e79e34d",
+    "version": "11.0.4",
+    "hash": "sha256-L0fuQ2PjzUUK+OR2C6oEp5eXdUFcLHlB+eCfw9QCwZk="
   },
   "static-dicts": {
     "repo": "swipl-devel",
