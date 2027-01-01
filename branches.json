@@ -35,6 +35,18 @@
     "version": "8.5.10",
     "hash": "sha256-JzgeNx5NHAmsl0rYwwZl6aBUvFlicm0/MlaoHmRPHVY="
   },
+  "ddebug": {
+    "repo": "swipl-devel",
+    "rev": "0e68cea7d3e7b682c539f47336c38772c426a325",
+    "version": "11.1.3",
+    "hash": "sha256-jX+OBzn8gIlgX8rxK9T1+ssgDzOQ9qRZ1qz629jw+UE="
+  },
+  "dynamic-facts": {
+    "repo": "swipl-devel",
+    "rev": "b3a6b56133601ee7cf88cdbb7c6087cf1959ef54",
+    "version": "11.1.3",
+    "hash": "sha256-SXOrHbAvFXBrp8Y5xi4W7zCSmLTtulG9yhxCc6J/Z3I="
+  },
   "index": {
     "repo": "swipl-devel",
     "rev": "94adedd027ddecd9761127cd56d66f1b140d6359",
